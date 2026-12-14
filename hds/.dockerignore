@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+benchmarks/results/
+benchmarks/gell/work/
+hds-run.log

@@ -424,3 +424,34 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+/run/cpu-bf16w-shakespeare-334k-b1-80k/checkpoint.neuro
+/run/cpu-bf16w-shakespeare-334k-b1-80k/loss_curve.png
+/run/cpu-bf16w-shakespeare-334k-b1-80k/loss_curve.pdf
+/run/gpu-fp32-shakespeare-334k-b1-80k/original
+*.bin
+/run/gpu-fp32-shakespeare-334k-b1-80k/checkpoint.neuro
+/run/cpu-bf16w-shakespeare-334k-b1-80k/original
+/run/gpu-fp32-shakespeare-334k-b1-80k/loss_curve.pdf
+/run/gpu-fp32-shakespeare-334k-b1-80k/loss_curve.png
+
+# Training outputs, checkpoints and local run directories (owner-private)
+*.neuro
+/run/**/loss_curve.*
+/run/publish/
+/run/**/original/
+
+# Python / pytest caches and local environments
+.pytest_cache/
+.venv/
+venv/
+
+# Local temporary and scratch files
+*.swp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Native build outputs and downloaded third-party sources (HDS benchmarks fetch Gell locally)
+/hds/build/
+/hds/benchmarks/results/
+/hds/benchmarks/gell/work/

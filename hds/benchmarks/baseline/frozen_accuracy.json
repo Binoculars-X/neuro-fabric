@@ -1,0 +1,68 @@
+{
+ "minutes": 360.0,
+ "limit_mmHg": 0.00255,
+ "scenarios": {
+  "A": {
+   "hdsgpu_vs_own_fp64": {
+    "fp32": 0.0012676745162281122
+   },
+   "gell": {
+    "shipped": {
+     "float32_vs_own_float64": 0.0006986058660878314,
+     "float64_vs_hdsgpu_fp64": 0.5718709275458593,
+     "float64_vs_hdsgpu_fp64_at_ball_centre": 0.07714865213710098,
+     "float64_vs_hdsgpu_fp64_inside_20_80": 0.17656458228155714,
+     "argmax_voxel": [
+      49,
+      49,
+      1
+     ],
+     "float32_vs_hdsgpu_fp64": 0.5719108581542969
+    },
+    "equivalent": {
+     "float32_vs_own_float64": 0.0007101967277733934,
+     "float64_vs_hdsgpu_fp64": 8.026448838904798e-08,
+     "float64_vs_hdsgpu_fp64_at_ball_centre": 7.7618221183684e-08,
+     "float64_vs_hdsgpu_fp64_inside_20_80": 8.026448838904798e-08,
+     "argmax_voxel": [
+      44,
+      44,
+      44
+     ],
+     "float32_vs_hdsgpu_fp64": 0.000710275523875481
+    }
+   }
+  },
+  "B": {
+   "hdsgpu_vs_own_fp64": {
+    "fp32": 0.001081362898805338
+   },
+   "gell": {
+    "shipped": {
+     "float32_vs_own_float64": 0.0005984179228981645,
+     "float64_vs_hdsgpu_fp64": 0.6254515211615725,
+     "float64_vs_hdsgpu_fp64_at_ball_centre": 0.03405846937078216,
+     "float64_vs_hdsgpu_fp64_inside_20_80": 0.18698709171830075,
+     "argmax_voxel": [
+      49,
+      49,
+      1
+     ],
+     "float32_vs_hdsgpu_fp64": 0.6254844665527344
+    },
+    "equivalent": {
+     "float32_vs_own_float64": 0.0006098490992449968,
+     "float64_vs_hdsgpu_fp64": 8.27112831558452e-08,
+     "float64_vs_hdsgpu_fp64_at_ball_centre": 7.730744044920357e-08,
+     "float64_vs_hdsgpu_fp64_inside_20_80": 8.27112831558452e-08,
+     "argmax_voxel": [
+      46,
+      48,
+      50
+     ],
+     "float32_vs_hdsgpu_fp64": 0.0006099206333374241
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+CPU Mesh memory is now allocated
+GPU Mesh memory is now allocated
+Mesh Concentration & E,F initialized
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+TIMING variant=shipped precision=float32 synced_us=195.97 launch_optimised_us=109.63 (median of 7 x 1000 steps)
+CPU Mesh data moved to GPU
+FIELD written /hds/benchmarks/results/work/gell32_A.bin after 36000 steps (shipped, float32)
+Mesh memory is now Free
+CPU Mesh memory is now allocated
+GPU Mesh memory is now allocated
+Mesh Concentration & E,F initialized
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+TIMING variant=equivalent precision=float32 synced_us=242.33 launch_optimised_us=62.38 (median of 7 x 1000 steps)
+CPU Mesh data moved to GPU
+FIELD written /hds/benchmarks/results/work/gelleq32_A.bin after 36000 steps (equivalent, float32)
+Mesh memory is now Free
+CPU Mesh memory is now allocated
+GPU Mesh memory is now allocated
+Mesh Concentration & E,F initialized
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+FIELD written /hds/benchmarks/results/work/gell32_B.bin after 36000 steps (shipped, float32)
+Mesh memory is now Free
+CPU Mesh memory is now allocated
+GPU Mesh memory is now allocated
+Mesh Concentration & E,F initialized
+CPU Mesh data moved to GPU
+CPU Mesh data moved to GPU
+FIELD written /hds/benchmarks/results/work/gelleq32_B.bin after 36000 steps (equivalent, float32)
+Mesh memory is now Free
+scenario A (S = 3/min, 360 min, 20 s)
+   hdsgpu fp32  max |field - fp64 field| 1.268e-03  PASS
+   Gell (shipped   ) float32 vs its own float64: 6.986e-04  PASS;  float64 vs hdsgpu fp64: max 5.719e-01 at [49, 49, 1], inside [20,80)^3 1.766e-01, ball centre 7.715e-02
+   Gell (equivalent) float32 vs its own float64: 7.102e-04  PASS;  float64 vs hdsgpu fp64: max 8.026e-08 at [44, 44, 44], inside [20,80)^3 8.026e-08, ball centre 7.762e-08
+scenario B (S = 30/min, 360 min, 20 s)
+   hdsgpu fp32  max |field - fp64 field| 1.081e-03  PASS
+   Gell (shipped   ) float32 vs its own float64: 5.984e-04  PASS;  float64 vs hdsgpu fp64: max 6.255e-01 at [49, 49, 1], inside [20,80)^3 1.870e-01, ball centre 3.406e-02
+   Gell (equivalent) float32 vs its own float64: 6.098e-04  PASS;  float64 vs hdsgpu fp64: max 8.271e-08 at [46, 48, 50], inside [20,80)^3 8.271e-08, ball centre 7.731e-08

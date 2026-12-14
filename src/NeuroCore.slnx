@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Neuro.Attention.Demo/Neuro.Attention.Demo.csproj" />
+    <Project Path="Neuro.Attention.TrainApp/Neuro.Attention.TrainApp.csproj" />
+    <Project Path="Neuro.Attention/Neuro.Attention.csproj" />
+    <Project Path="Neuro.Core/Neuro.Core.csproj" Id="f61940a5-bdd3-4e89-81d1-bfa5e536fec7" />
+    <Project Path="Neuro.Gpu/Neuro.Gpu.csproj" />
+    <Project Path="Neuro.Infrastructure/Neuro.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Neuro.Attention.Tests/Neuro.Attention.Tests.csproj" />
+    <Project Path="Neuro.Core.Tests/Neuro.Core.Tests.csproj" Id="cbcd8e37-1522-42a7-b921-85253d97368f" />
+    <Project Path="Neuro.Gpu.Tests/Neuro.Gpu.Tests.csproj" />
+  </Folder>
+</Solution>

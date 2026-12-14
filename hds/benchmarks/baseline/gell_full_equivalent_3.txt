@@ -1,0 +1,65 @@
+cudaLimitStackSize: 1 KB
+cudaLimitPrintfFifoSize: 6144 KB
+cudaLimitMallocHeapSize: 8 MB 
+Free Gpu Mem: 22988 MB
+Total Gpu Mem: 24563 MB
+CPU Mesh memory is now allocated
+GPU Mesh memory is now allocated
+Mesh Concentration & E,F initialized
+CPU Mesh data moved to GPU
+Initialization Finished, takes 0.041201
+Volume center is 1000.000000, Cell Init Ball radius is 102.297958
+Cell initialized
+Simulation Start -- Current Cell Num: 1157
+
+Simulation Iter 1 Finished, takes 0.104604s
+Cell Num: 1157
+Accumulative Time 0.104997s
+
+Simulation Iter 2 Finished, takes 0.104538s
+Cell Num: 1157
+Accumulative Time 0.210432s
+
+Simulation Iter 3 Finished, takes 0.102027s
+Cell Num: 1157
+Accumulative Time 0.313137s
+
+Simulation Iter 4 Finished, takes 0.09915s
+Cell Num: 1157
+Accumulative Time 0.412907s
+
+Simulation Iter 5 Finished, takes 0.121144s
+Cell Num: 1157
+Accumulative Time 0.534722s
+
+Simulation Iter 6 Finished, takes 0.101838s
+Cell Num: 1157
+Accumulative Time 0.637183s
+
+Simulation Iter 7 Finished, takes 0.102428s
+Cell Num: 1157
+Accumulative Time 0.740264s
+
+Simulation Iter 8 Finished, takes 0.100919s
+Cell Num: 1157
+Accumulative Time 0.841843s
+
+Simulation Iter 9 Finished, takes 0.135879s
+Cell Num: 1157
+Accumulative Time 0.978375s
+
+Simulation Iter 10 Finished, takes 0.099853s
+Cell Num: 1157
+Accumulative Time 1.07886s
+
+Simulation Iter 11 Finished, takes 0.21287s
+Cell Num: 1157
+Accumulative Time 1.29236s
+
+
+Simulation Finished, takes 1.29306
+GPU Mesh data moved to CPU
+GPU Mesh slice data moved to CPU
+Final File Save Finished, takes 0.913744
+Whole Simulation and Saving process finished!
+Mesh memory is now Free

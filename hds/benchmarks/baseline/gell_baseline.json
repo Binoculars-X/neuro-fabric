@@ -1,0 +1,216 @@
+{
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "python": "3.12.3",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "time_utc": "2026-12-14T00:51:24Z"
+ },
+ "gell": {
+  "shipped": {
+   "diffusion_float32": {
+    "synced_us": 195.97,
+    "launch_optimised_us": 109.63
+   },
+   "runs": [
+    {
+     "iteration_seconds": [
+      0.290021,
+      0.276852,
+      0.146624,
+      0.151712,
+      0.160558,
+      0.207757,
+      0.276038,
+      0.14962,
+      0.18741,
+      0.251333,
+      0.338045
+     ],
+     "cells_end": 1157
+    },
+    {
+     "iteration_seconds": [
+      0.158028,
+      0.266551,
+      0.337244,
+      0.330811,
+      0.304658,
+      0.217355,
+      0.142495,
+      0.346926,
+      0.219737,
+      0.215923,
+      0.199282
+     ],
+     "cells_end": 1157
+    },
+    {
+     "iteration_seconds": [
+      0.223512,
+      0.263401,
+      0.324239,
+      0.288646,
+      0.275288,
+      0.153403,
+      0.144045,
+      0.169501,
+      0.184189,
+      0.146624,
+      0.146515
+     ],
+     "cells_end": 1157
+    }
+   ],
+   "full_s_per_sim_min_median": 0.0361065,
+   "full_s_per_sim_min_best": 0.02374916666666667,
+   "iterations": 30
+  },
+  "equivalent": {
+   "diffusion_float32": {
+    "synced_us": 242.33,
+    "launch_optimised_us": 62.38
+   },
+   "runs": [
+    {
+     "iteration_seconds": [
+      0.109732,
+      0.125144,
+      0.109554,
+      0.104268,
+      0.100151,
+      0.10025,
+      0.119631,
+      0.174205,
+      0.221664,
+      0.217963,
+      0.241864
+     ],
+     "cells_end": 1157
+    },
+    {
+     "iteration_seconds": [
+      0.108848,
+      0.103406,
+      0.200825,
+      0.140683,
+      0.111675,
+      0.098289,
+      0.098688,
+      0.119605,
+      0.100871,
+      0.099662,
+      0.096966
+     ],
+     "cells_end": 1157
+    },
+    {
+     "iteration_seconds": [
+      0.104604,
+      0.104538,
+      0.102027,
+      0.09915,
+      0.121144,
+      0.101838,
+      0.102428,
+      0.100919,
+      0.135879,
+      0.099853,
+      0.21287
+     ],
+     "cells_end": 1157
+    }
+   ],
+   "full_s_per_sim_min_median": 0.0174005,
+   "full_s_per_sim_min_best": 0.016161,
+   "iterations": 30
+  }
+ },
+ "hdsgpu": {
+  "fp32": {
+   "solver_step_us": 49.423090094933286,
+   "uptake_pass_us": 7.142900140024722,
+   "step_with_one_uptake_pass_us": 56.56599023495801,
+   "full_s_per_sim_min_median": 0.012516172333562281,
+   "full_s_per_sim_min_best": 0.01042648300062865,
+   "windows": 30
+  },
+  "fp64": {
+   "solver_step_us": 111.9177851069253,
+   "uptake_pass_us": 7.539814978372306,
+   "step_with_one_uptake_pass_us": 119.4576000852976,
+   "full_s_per_sim_min_median": 0.02117270066810306,
+   "full_s_per_sim_min_best": 0.016537206999297876,
+   "windows": 30
+  }
+ },
+ "frozen_accuracy": {
+  "minutes": 360.0,
+  "limit_mmHg": 0.00255,
+  "scenarios": {
+   "A": {
+    "hdsgpu_vs_own_fp64": {
+     "fp32": 0.0012676745162281122
+    },
+    "gell": {
+     "shipped": {
+      "float32_vs_own_float64": 0.0006986058660878314,
+      "float64_vs_hdsgpu_fp64": 0.5718709275458593,
+      "float64_vs_hdsgpu_fp64_at_ball_centre": 0.07714865213710098,
+      "float64_vs_hdsgpu_fp64_inside_20_80": 0.17656458228155714,
+      "argmax_voxel": [
+       49,
+       49,
+       1
+      ],
+      "float32_vs_hdsgpu_fp64": 0.5719108581542969
+     },
+     "equivalent": {
+      "float32_vs_own_float64": 0.0007101967277733934,
+      "float64_vs_hdsgpu_fp64": 8.026448838904798e-08,
+      "float64_vs_hdsgpu_fp64_at_ball_centre": 7.7618221183684e-08,
+      "float64_vs_hdsgpu_fp64_inside_20_80": 8.026448838904798e-08,
+      "argmax_voxel": [
+       44,
+       44,
+       44
+      ],
+      "float32_vs_hdsgpu_fp64": 0.000710275523875481
+     }
+    }
+   },
+   "B": {
+    "hdsgpu_vs_own_fp64": {
+     "fp32": 0.001081362898805338
+    },
+    "gell": {
+     "shipped": {
+      "float32_vs_own_float64": 0.0005984179228981645,
+      "float64_vs_hdsgpu_fp64": 0.6254515211615725,
+      "float64_vs_hdsgpu_fp64_at_ball_centre": 0.03405846937078216,
+      "float64_vs_hdsgpu_fp64_inside_20_80": 0.18698709171830075,
+      "argmax_voxel": [
+       49,
+       49,
+       1
+      ],
+      "float32_vs_hdsgpu_fp64": 0.6254844665527344
+     },
+     "equivalent": {
+      "float32_vs_own_float64": 0.0006098490992449968,
+      "float64_vs_hdsgpu_fp64": 8.27112831558452e-08,
+      "float64_vs_hdsgpu_fp64_at_ball_centre": 7.730744044920357e-08,
+      "float64_vs_hdsgpu_fp64_inside_20_80": 8.27112831558452e-08,
+      "argmax_voxel": [
+       46,
+       48,
+       50
+      ],
+      "float32_vs_hdsgpu_fp64": 0.0006099206333374241
+     }
+    }
+   }
+  }
+ }
+}

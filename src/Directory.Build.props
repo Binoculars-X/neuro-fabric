@@ -1,0 +1,17 @@
+<Project>
+
+  <!-- Automatically activate NoGpu mode when building via the NoGpu solution -->
+  <PropertyGroup Condition="'$(SolutionName)' == 'NeuroCore.NoGpu'">
+    <NoGpu>true</NoGpu>
+  </PropertyGroup>
+
+  <!-- Read version from version.txt — edit that file to bump all assemblies at once -->
+  <PropertyGroup>
+    <VersionPrefix>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)version.txt').Trim().TrimStart('v'))</VersionPrefix>
+    <Version>$(VersionPrefix)</Version>
+    <AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
+    <FileVersion>$(VersionPrefix)</FileVersion>
+    <InformationalVersion>$(VersionPrefix)</InformationalVersion>
+  </PropertyGroup>
+
+</Project>

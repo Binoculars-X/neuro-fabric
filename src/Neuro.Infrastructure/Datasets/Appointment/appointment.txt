@@ -1,0 +1,600 @@
+would wednesday morning suit you?
+can i book an appointment for friday afternoon?
+would thursday morning suit you?
+is the doctor available on wednesday afternoon?
+can i book an appointment for tuesday afternoon?
+is the doctor available on friday afternoon?
+is the doctor available on tuesday morning?
+can i book an appointment for tuesday morning?
+can i book an appointment for monday morning?
+can i book an appointment for monday afternoon?
+would friday afternoon suit you?
+can i book an appointment for thursday morning?
+can i book an appointment for wednesday morning?
+can i book an appointment for thursday afternoon?
+would wednesday afternoon suit you?
+would monday morning suit you?
+is the doctor available on monday afternoon?
+is the doctor available on thursday morning?
+would monday afternoon suit you?
+is the doctor available on wednesday morning?
+is the doctor available on monday morning?
+can i book an appointment for wednesday afternoon?
+can i book an appointment for friday morning?
+is the doctor available on tuesday afternoon?
+would tuesday afternoon suit you?
+is the doctor available on thursday afternoon?
+would tuesday morning suit you?
+would thursday afternoon suit you?
+would friday morning suit you?
+is the doctor available on friday morning?
+would thursday afternoon suit you?
+can i book an appointment for tuesday morning?
+would tuesday afternoon suit you?
+can i book an appointment for thursday morning?
+is the doctor available on tuesday morning?
+is the doctor available on thursday morning?
+would thursday morning suit you?
+can i book an appointment for wednesday afternoon?
+is the doctor available on friday morning?
+is the doctor available on wednesday morning?
+can i book an appointment for monday afternoon?
+is the doctor available on wednesday afternoon?
+is the doctor available on monday morning?
+is the doctor available on monday afternoon?
+would wednesday afternoon suit you?
+would monday morning suit you?
+is the doctor available on friday afternoon?
+can i book an appointment for tuesday afternoon?
+would wednesday morning suit you?
+is the doctor available on thursday afternoon?
+would friday afternoon suit you?
+would monday afternoon suit you?
+can i book an appointment for wednesday morning?
+can i book an appointment for monday morning?
+would tuesday morning suit you?
+is the doctor available on tuesday afternoon?
+can i book an appointment for thursday afternoon?
+can i book an appointment for friday morning?
+would friday morning suit you?
+can i book an appointment for friday afternoon?
+is the doctor available on wednesday morning?
+can i book an appointment for tuesday afternoon?
+can i book an appointment for friday afternoon?
+would tuesday morning suit you?
+can i book an appointment for tuesday morning?
+is the doctor available on friday afternoon?
+would thursday afternoon suit you?
+would wednesday morning suit you?
+would monday afternoon suit you?
+can i book an appointment for monday afternoon?
+would friday afternoon suit you?
+is the doctor available on monday afternoon?
+is the doctor available on wednesday afternoon?
+would monday morning suit you?
+is the doctor available on tuesday afternoon?
+can i book an appointment for wednesday morning?
+would tuesday afternoon suit you?
+is the doctor available on thursday afternoon?
+can i book an appointment for thursday morning?
+can i book an appointment for wednesday afternoon?
+is the doctor available on thursday morning?
+would thursday morning suit you?
+can i book an appointment for monday morning?
+can i book an appointment for thursday afternoon?
+is the doctor available on friday morning?
+would wednesday afternoon suit you?
+would friday morning suit you?
+can i book an appointment for friday morning?
+is the doctor available on tuesday morning?
+is the doctor available on monday morning?
+is the doctor available on thursday afternoon?
+is the doctor available on monday afternoon?
+would monday afternoon suit you?
+would friday morning suit you?
+would friday afternoon suit you?
+is the doctor available on monday morning?
+is the doctor available on tuesday afternoon?
+can i book an appointment for thursday afternoon?
+can i book an appointment for tuesday afternoon?
+would thursday morning suit you?
+can i book an appointment for thursday morning?
+would tuesday afternoon suit you?
+can i book an appointment for monday afternoon?
+is the doctor available on friday afternoon?
+is the doctor available on wednesday afternoon?
+is the doctor available on friday morning?
+is the doctor available on thursday morning?
+is the doctor available on tuesday morning?
+can i book an appointment for monday morning?
+is the doctor available on wednesday morning?
+would wednesday morning suit you?
+can i book an appointment for friday morning?
+can i book an appointment for wednesday afternoon?
+would thursday afternoon suit you?
+can i book an appointment for tuesday morning?
+can i book an appointment for wednesday morning?
+can i book an appointment for friday afternoon?
+would monday morning suit you?
+would wednesday afternoon suit you?
+would tuesday morning suit you?
+is the doctor available on friday afternoon?
+can i book an appointment for monday morning?
+would wednesday morning suit you?
+would wednesday afternoon suit you?
+can i book an appointment for friday afternoon?
+can i book an appointment for friday morning?
+would thursday morning suit you?
+can i book an appointment for tuesday afternoon?
+would tuesday afternoon suit you?
+is the doctor available on thursday afternoon?
+would monday morning suit you?
+would friday afternoon suit you?
+is the doctor available on wednesday afternoon?
+can i book an appointment for wednesday morning?
+can i book an appointment for thursday afternoon?
+can i book an appointment for thursday morning?
+is the doctor available on tuesday morning?
+would friday morning suit you?
+would monday afternoon suit you?
+is the doctor available on monday afternoon?
+is the doctor available on friday morning?
+would tuesday morning suit you?
+can i book an appointment for wednesday afternoon?
+is the doctor available on monday morning?
+can i book an appointment for monday afternoon?
+is the doctor available on thursday morning?
+is the doctor available on wednesday morning?
+can i book an appointment for tuesday morning?
+would thursday afternoon suit you?
+is the doctor available on tuesday afternoon?
+thursday afternoon is confirmed for you.
+tuesday morning is confirmed for you.
+wednesday afternoon is confirmed for you.
+yes the doctor is available on wednesday morning.
+yes the doctor is available on tuesday morning.
+monday morning is confirmed for you.
+monday afternoon is confirmed for you.
+tuesday afternoon is confirmed for you.
+your appointment is confirmed for wednesday morning.
+your appointment is confirmed for friday afternoon.
+your appointment is confirmed for tuesday afternoon.
+your appointment is confirmed for monday morning.
+your appointment is confirmed for tuesday morning.
+yes the doctor is available on monday morning.
+your appointment is confirmed for monday afternoon.
+your appointment is confirmed for thursday afternoon.
+your appointment is confirmed for thursday morning.
+yes the doctor is available on monday afternoon.
+your appointment is confirmed for friday morning.
+yes the doctor is available on thursday afternoon.
+thursday morning is confirmed for you.
+your appointment is confirmed for wednesday afternoon.
+yes the doctor is available on friday morning.
+wednesday morning is confirmed for you.
+yes the doctor is available on friday afternoon.
+friday afternoon is confirmed for you.
+yes the doctor is available on thursday morning.
+yes the doctor is available on wednesday afternoon.
+friday morning is confirmed for you.
+yes the doctor is available on tuesday afternoon.
+wednesday morning is confirmed for you.
+yes the doctor is available on tuesday morning.
+your appointment is confirmed for monday morning.
+yes the doctor is available on wednesday morning.
+yes the doctor is available on friday afternoon.
+your appointment is confirmed for thursday morning.
+friday morning is confirmed for you.
+yes the doctor is available on monday morning.
+yes the doctor is available on thursday afternoon.
+your appointment is confirmed for tuesday afternoon.
+your appointment is confirmed for friday afternoon.
+thursday afternoon is confirmed for you.
+your appointment is confirmed for thursday afternoon.
+yes the doctor is available on tuesday afternoon.
+your appointment is confirmed for friday morning.
+your appointment is confirmed for wednesday morning.
+monday afternoon is confirmed for you.
+your appointment is confirmed for wednesday afternoon.
+your appointment is confirmed for monday afternoon.
+tuesday morning is confirmed for you.
+tuesday afternoon is confirmed for you.
+yes the doctor is available on monday afternoon.
+yes the doctor is available on thursday morning.
+yes the doctor is available on friday morning.
+wednesday afternoon is confirmed for you.
+yes the doctor is available on wednesday afternoon.
+your appointment is confirmed for tuesday morning.
+friday afternoon is confirmed for you.
+monday morning is confirmed for you.
+thursday morning is confirmed for you.
+yes the doctor is available on monday afternoon.
+yes the doctor is available on friday morning.
+yes the doctor is available on wednesday afternoon.
+your appointment is confirmed for monday afternoon.
+your appointment is confirmed for friday afternoon.
+friday morning is confirmed for you.
+friday afternoon is confirmed for you.
+yes the doctor is available on thursday morning.
+yes the doctor is available on tuesday afternoon.
+yes the doctor is available on thursday afternoon.
+wednesday morning is confirmed for you.
+your appointment is confirmed for wednesday afternoon.
+your appointment is confirmed for tuesday morning.
+your appointment is confirmed for monday morning.
+your appointment is confirmed for thursday afternoon.
+thursday afternoon is confirmed for you.
+your appointment is confirmed for tuesday afternoon.
+wednesday afternoon is confirmed for you.
+monday afternoon is confirmed for you.
+monday morning is confirmed for you.
+your appointment is confirmed for thursday morning.
+yes the doctor is available on tuesday morning.
+your appointment is confirmed for wednesday morning.
+yes the doctor is available on friday afternoon.
+thursday morning is confirmed for you.
+your appointment is confirmed for friday morning.
+tuesday morning is confirmed for you.
+tuesday afternoon is confirmed for you.
+yes the doctor is available on monday morning.
+yes the doctor is available on wednesday morning.
+yes the doctor is available on friday morning.
+monday morning is confirmed for you.
+your appointment is confirmed for wednesday afternoon.
+your appointment is confirmed for thursday afternoon.
+your appointment is confirmed for thursday morning.
+yes the doctor is available on wednesday afternoon.
+your appointment is confirmed for monday afternoon.
+your appointment is confirmed for tuesday afternoon.
+friday morning is confirmed for you.
+yes the doctor is available on tuesday afternoon.
+your appointment is confirmed for friday afternoon.
+monday afternoon is confirmed for you.
+tuesday morning is confirmed for you.
+wednesday afternoon is confirmed for you.
+friday afternoon is confirmed for you.
+yes the doctor is available on wednesday morning.
+your appointment is confirmed for monday morning.
+thursday afternoon is confirmed for you.
+wednesday morning is confirmed for you.
+your appointment is confirmed for wednesday morning.
+yes the doctor is available on thursday morning.
+yes the doctor is available on friday afternoon.
+yes the doctor is available on thursday afternoon.
+your appointment is confirmed for tuesday morning.
+your appointment is confirmed for friday morning.
+yes the doctor is available on monday afternoon.
+thursday morning is confirmed for you.
+yes the doctor is available on monday morning.
+tuesday afternoon is confirmed for you.
+yes the doctor is available on tuesday morning.
+yes the doctor is available on friday afternoon.
+friday afternoon is confirmed for you.
+thursday morning is confirmed for you.
+yes the doctor is available on tuesday afternoon.
+your appointment is confirmed for monday morning.
+your appointment is confirmed for tuesday morning.
+yes the doctor is available on monday morning.
+yes the doctor is available on tuesday morning.
+your appointment is confirmed for friday morning.
+friday morning is confirmed for you.
+yes the doctor is available on monday afternoon.
+monday morning is confirmed for you.
+your appointment is confirmed for tuesday afternoon.
+your appointment is confirmed for monday afternoon.
+your appointment is confirmed for wednesday afternoon.
+your appointment is confirmed for friday afternoon.
+wednesday afternoon is confirmed for you.
+your appointment is confirmed for thursday morning.
+wednesday morning is confirmed for you.
+monday afternoon is confirmed for you.
+yes the doctor is available on friday morning.
+your appointment is confirmed for thursday afternoon.
+thursday afternoon is confirmed for you.
+yes the doctor is available on wednesday afternoon.
+yes the doctor is available on thursday afternoon.
+your appointment is confirmed for wednesday morning.
+tuesday morning is confirmed for you.
+yes the doctor is available on thursday morning.
+tuesday afternoon is confirmed for you.
+yes the doctor is available on wednesday morning.
+we do not have any slots free on wednesday morning.
+sorry the doctor is not available on monday afternoon.
+we do not have any slots free on monday morning.
+sorry the doctor is not available on monday morning.
+would tuesday morning suit you instead?
+would wednesday morning suit you instead?
+we do not have any slots free on monday afternoon.
+would friday afternoon suit you instead?
+we do not have any slots free on tuesday morning.
+would friday morning suit you instead?
+would thursday afternoon suit you instead?
+sorry the doctor is not available on friday morning.
+would tuesday afternoon suit you instead?
+we do not have any slots free on tuesday afternoon.
+sorry the doctor is not available on wednesday morning.
+sorry the doctor is not available on wednesday afternoon.
+would thursday morning suit you instead?
+would monday afternoon suit you instead?
+sorry the doctor is not available on tuesday afternoon.
+sorry the doctor is not available on friday afternoon.
+sorry the doctor is not available on thursday afternoon.
+would monday morning suit you instead?
+we do not have any slots free on friday afternoon.
+sorry the doctor is not available on tuesday morning.
+we do not have any slots free on friday morning.
+would wednesday afternoon suit you instead?
+we do not have any slots free on wednesday afternoon.
+we do not have any slots free on thursday afternoon.
+we do not have any slots free on thursday morning.
+sorry the doctor is not available on thursday morning.
+sorry the doctor is not available on tuesday morning.
+sorry the doctor is not available on friday afternoon.
+we do not have any slots free on tuesday morning.
+we do not have any slots free on tuesday afternoon.
+we do not have any slots free on thursday morning.
+would monday morning suit you instead?
+would wednesday morning suit you instead?
+would monday afternoon suit you instead?
+would friday afternoon suit you instead?
+would thursday morning suit you instead?
+sorry the doctor is not available on monday morning.
+sorry the doctor is not available on monday afternoon.
+sorry the doctor is not available on tuesday afternoon.
+we do not have any slots free on wednesday morning.
+sorry the doctor is not available on wednesday afternoon.
+sorry the doctor is not available on thursday afternoon.
+sorry the doctor is not available on thursday morning.
+would thursday afternoon suit you instead?
+sorry the doctor is not available on friday morning.
+we do not have any slots free on friday morning.
+we do not have any slots free on monday morning.
+would wednesday afternoon suit you instead?
+would tuesday afternoon suit you instead?
+we do not have any slots free on wednesday afternoon.
+we do not have any slots free on monday afternoon.
+sorry the doctor is not available on wednesday morning.
+we do not have any slots free on thursday afternoon.
+would tuesday morning suit you instead?
+we do not have any slots free on friday afternoon.
+would friday morning suit you instead?
+we do not have any slots free on friday morning.
+we do not have any slots free on monday morning.
+would thursday morning suit you instead?
+sorry the doctor is not available on monday morning.
+would wednesday morning suit you instead?
+would friday morning suit you instead?
+sorry the doctor is not available on thursday morning.
+we do not have any slots free on thursday morning.
+sorry the doctor is not available on tuesday afternoon.
+we do not have any slots free on wednesday morning.
+we do not have any slots free on wednesday afternoon.
+sorry the doctor is not available on wednesday morning.
+would friday afternoon suit you instead?
+sorry the doctor is not available on friday morning.
+sorry the doctor is not available on tuesday morning.
+we do not have any slots free on tuesday afternoon.
+we do not have any slots free on tuesday morning.
+would wednesday afternoon suit you instead?
+would monday afternoon suit you instead?
+sorry the doctor is not available on thursday afternoon.
+sorry the doctor is not available on wednesday afternoon.
+sorry the doctor is not available on friday afternoon.
+sorry the doctor is not available on monday afternoon.
+we do not have any slots free on monday afternoon.
+would tuesday morning suit you instead?
+would tuesday afternoon suit you instead?
+we do not have any slots free on friday afternoon.
+would thursday afternoon suit you instead?
+we do not have any slots free on thursday afternoon.
+would monday morning suit you instead?
+we do not have any slots free on wednesday afternoon.
+we do not have any slots free on friday afternoon.
+would monday afternoon suit you instead?
+would tuesday morning suit you instead?
+sorry the doctor is not available on monday morning.
+would thursday morning suit you instead?
+would thursday afternoon suit you instead?
+we do not have any slots free on tuesday morning.
+we do not have any slots free on wednesday morning.
+sorry the doctor is not available on thursday afternoon.
+we do not have any slots free on monday afternoon.
+sorry the doctor is not available on monday afternoon.
+we do not have any slots free on tuesday afternoon.
+we do not have any slots free on thursday afternoon.
+would friday afternoon suit you instead?
+would tuesday afternoon suit you instead?
+sorry the doctor is not available on tuesday afternoon.
+sorry the doctor is not available on wednesday morning.
+sorry the doctor is not available on thursday morning.
+would friday morning suit you instead?
+would wednesday afternoon suit you instead?
+we do not have any slots free on friday morning.
+sorry the doctor is not available on wednesday afternoon.
+would wednesday morning suit you instead?
+would monday morning suit you instead?
+we do not have any slots free on thursday morning.
+sorry the doctor is not available on friday afternoon.
+sorry the doctor is not available on friday morning.
+we do not have any slots free on monday morning.
+sorry the doctor is not available on tuesday morning.
+sorry the doctor is not available on monday morning.
+sorry the doctor is not available on thursday afternoon.
+would friday morning suit you instead?
+would monday morning suit you instead?
+would friday afternoon suit you instead?
+we do not have any slots free on monday morning.
+we do not have any slots free on thursday afternoon.
+we do not have any slots free on friday morning.
+sorry the doctor is not available on thursday morning.
+sorry the doctor is not available on tuesday afternoon.
+sorry the doctor is not available on wednesday afternoon.
+would thursday morning suit you instead?
+would thursday afternoon suit you instead?
+would tuesday afternoon suit you instead?
+sorry the doctor is not available on friday afternoon.
+would wednesday morning suit you instead?
+we do not have any slots free on wednesday morning.
+we do not have any slots free on friday afternoon.
+sorry the doctor is not available on friday morning.
+we do not have any slots free on tuesday afternoon.
+we do not have any slots free on monday afternoon.
+we do not have any slots free on tuesday morning.
+we do not have any slots free on wednesday afternoon.
+sorry the doctor is not available on wednesday morning.
+would monday afternoon suit you instead?
+would tuesday morning suit you instead?
+would wednesday afternoon suit you instead?
+we do not have any slots free on thursday morning.
+sorry the doctor is not available on tuesday morning.
+sorry the doctor is not available on monday afternoon.
+we will send you a reminder before tuesday morning.
+please confirm if wednesday afternoon would suit you.
+your appointment is rescheduled for monday morning.
+your appointment is rescheduled for tuesday afternoon.
+we will send you a reminder before friday morning.
+we will send you a reminder before monday afternoon.
+your appointment is rescheduled for monday afternoon.
+your appointment is rescheduled for wednesday afternoon.
+please confirm if thursday morning would suit you.
+please confirm if friday morning would suit you.
+please confirm if monday morning would suit you.
+we will send you a reminder before monday morning.
+thank you your appointment is booked.
+please confirm if thursday afternoon would suit you.
+please arrive early for your appointment.
+we will send you a reminder before wednesday afternoon.
+we will send you a reminder before wednesday morning.
+we will send you a reminder before thursday afternoon.
+we will send you a reminder before thursday morning.
+please confirm if friday afternoon would suit you.
+we will send you a reminder before friday afternoon.
+your appointment is rescheduled for thursday morning.
+please confirm if monday afternoon would suit you.
+your appointment is rescheduled for tuesday morning.
+please confirm if tuesday morning would suit you.
+we will send you a reminder before tuesday afternoon.
+thank you your booking is confirmed.
+your appointment is rescheduled for wednesday morning.
+please confirm if tuesday afternoon would suit you.
+please confirm if wednesday morning would suit you.
+please confirm if wednesday morning would suit you.
+please confirm if thursday afternoon would suit you.
+we will send you a reminder before wednesday morning.
+please confirm if friday afternoon would suit you.
+your appointment is rescheduled for tuesday morning.
+your appointment is rescheduled for thursday morning.
+your appointment is rescheduled for wednesday morning.
+we will send you a reminder before wednesday afternoon.
+please confirm if tuesday afternoon would suit you.
+your appointment is rescheduled for tuesday afternoon.
+we will send you a reminder before monday afternoon.
+your appointment is rescheduled for wednesday afternoon.
+please confirm if thursday morning would suit you.
+we will send you a reminder before friday morning.
+please arrive early for your appointment.
+we will send you a reminder before monday morning.
+please confirm if wednesday afternoon would suit you.
+please confirm if tuesday morning would suit you.
+we will send you a reminder before tuesday morning.
+your appointment is rescheduled for monday morning.
+thank you your booking is confirmed.
+we will send you a reminder before thursday afternoon.
+we will send you a reminder before friday afternoon.
+your appointment is rescheduled for monday afternoon.
+we will send you a reminder before thursday morning.
+please confirm if monday morning would suit you.
+please confirm if friday morning would suit you.
+please confirm if monday afternoon would suit you.
+we will send you a reminder before tuesday afternoon.
+thank you your appointment is booked.
+we will send you a reminder before wednesday morning.
+please confirm if wednesday morning would suit you.
+please confirm if monday afternoon would suit you.
+please confirm if monday morning would suit you.
+we will send you a reminder before tuesday afternoon.
+your appointment is rescheduled for tuesday afternoon.
+please confirm if friday morning would suit you.
+your appointment is rescheduled for wednesday afternoon.
+your appointment is rescheduled for monday morning.
+we will send you a reminder before friday afternoon.
+thank you your appointment is booked.
+your appointment is rescheduled for monday afternoon.
+we will send you a reminder before tuesday morning.
+please confirm if tuesday morning would suit you.
+we will send you a reminder before thursday afternoon.
+your appointment is rescheduled for wednesday morning.
+please confirm if wednesday afternoon would suit you.
+your appointment is rescheduled for thursday morning.
+please confirm if thursday morning would suit you.
+we will send you a reminder before monday morning.
+please arrive early for your appointment.
+please confirm if thursday afternoon would suit you.
+we will send you a reminder before thursday morning.
+thank you your booking is confirmed.
+we will send you a reminder before wednesday afternoon.
+we will send you a reminder before friday morning.
+we will send you a reminder before monday afternoon.
+please confirm if friday afternoon would suit you.
+your appointment is rescheduled for tuesday morning.
+please confirm if tuesday afternoon would suit you.
+please arrive early for your appointment.
+your appointment is rescheduled for tuesday afternoon.
+we will send you a reminder before monday morning.
+we will send you a reminder before tuesday morning.
+please confirm if monday morning would suit you.
+we will send you a reminder before thursday morning.
+please confirm if wednesday morning would suit you.
+we will send you a reminder before tuesday afternoon.
+please confirm if wednesday afternoon would suit you.
+please confirm if tuesday morning would suit you.
+we will send you a reminder before monday afternoon.
+we will send you a reminder before wednesday morning.
+thank you your booking is confirmed.
+your appointment is rescheduled for thursday morning.
+please confirm if tuesday afternoon would suit you.
+please confirm if thursday morning would suit you.
+we will send you a reminder before wednesday afternoon.
+we will send you a reminder before friday afternoon.
+please confirm if friday afternoon would suit you.
+please confirm if monday afternoon would suit you.
+your appointment is rescheduled for monday afternoon.
+please confirm if friday morning would suit you.
+we will send you a reminder before thursday afternoon.
+your appointment is rescheduled for wednesday afternoon.
+your appointment is rescheduled for tuesday morning.
+please confirm if thursday afternoon would suit you.
+your appointment is rescheduled for wednesday morning.
+your appointment is rescheduled for monday morning.
+thank you your appointment is booked.
+we will send you a reminder before friday morning.
+your appointment is rescheduled for monday afternoon.
+please confirm if friday morning would suit you.
+we will send you a reminder before wednesday morning.
+please confirm if friday afternoon would suit you.
+your appointment is rescheduled for wednesday afternoon.
+please confirm if monday morning would suit you.
+please confirm if thursday morning would suit you.
+please confirm if tuesday afternoon would suit you.
+we will send you a reminder before tuesday afternoon.
+your appointment is rescheduled for wednesday morning.
+your appointment is rescheduled for thursday morning.
+please confirm if tuesday morning would suit you.
+we will send you a reminder before friday afternoon.
+your appointment is rescheduled for tuesday morning.
+your appointment is rescheduled for tuesday afternoon.
+your appointment is rescheduled for monday morning.
+please confirm if thursday afternoon would suit you.
+we will send you a reminder before wednesday afternoon.
+we will send you a reminder before monday morning.
+we will send you a reminder before thursday afternoon.
+we will send you a reminder before thursday morning.
+thank you your booking is confirmed.
+we will send you a reminder before monday afternoon.
+thank you your appointment is booked.
+please confirm if wednesday afternoon would suit you.
+please confirm if monday afternoon would suit you.
+please arrive early for your appointment.
+please confirm if wednesday morning would suit you.
+we will send you a reminder before tuesday morning.
+we will send you a reminder before friday morning.
